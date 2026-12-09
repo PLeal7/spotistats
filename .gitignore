@@ -3,3 +3,4 @@
 data/
 .cache
 output/
+.git-sha1-backup/
